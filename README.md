@@ -1,136 +1,148 @@
-# 🌍 Samarkand Travel Guide
+# 🕌 Samarkand Travel — A Guide to the Silk Road's Jewel
 
-Welcome to the **Samarkand Travel Guide**! This project is a comprehensive guide to exploring the historic city of Samarkand, Uzbekistan. Discover the city's rich history, iconic landmarks, vibrant museums, and much more.
+A one-page travel guide to **Samarkand, Uzbekistan** 🇺🇿: a history timeline, the city's landmarks and museums, and a photo gallery, all in **10 languages**. 🌍
 
----
+Plain **HTML, CSS and JavaScript**. No build step, no dependencies. ⚡
 
-## 🖥️ Preview
+<p align="left">
+  <img src="https://img.shields.io/badge/HTML5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5">
+  <img src="https://img.shields.io/badge/CSS3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3">
+  <img src="https://img.shields.io/badge/JavaScript-%23F7DF1C.svg?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript">
+  <img src="https://img.shields.io/badge/Languages-10-blue.svg?style=for-the-badge" alt="10 languages">
+  <img src="https://img.shields.io/badge/License-MIT-green.svg?style=for-the-badge" alt="MIT License">
+</p>
 
-### 💻 Desktop
+🌐 **Live demo:** [samarkand-travel.netlify.app](https://samarkand-travel.netlify.app/)
 
-![Desktop Preview](./src/images/desktop.png)
+## 📚 Table of Contents
 
-### 📱 Mobile
-
-![Mobile Preview](./src/images/mobile.png)
-
----
-
-## ℹ️ About the Project
-
-The **Samarkand Travel Guide** provides tourists and history enthusiasts with detailed information about Samarkand's most notable sites. The guide includes sections on the city's history, landmarks, museums, tours, and more.
-
----
+- [✨ Features](#-features)
+- [📸 Screenshots](#-screenshots)
+- [🧭 How to Use](#-how-to-use)
+- [🚀 Getting Started](#-getting-started)
+- [🌍 Languages](#-languages)
+- [🗂 Structure](#-structure)
+- [🛠 Tech Stack](#-tech-stack)
+- [🤝 Contributing](#-contributing)
+- [📄 License](#-license)
+- [📬 Connect with Me](#-connect-with-me)
 
 ## ✨ Features
 
-- ✅ **Responsive Design**: The website is optimized for both desktop and mobile devices.  
-- 📚 **Rich Content**: Includes detailed information on Samarkand's history, landmarks, museums, and tours.  
-- 🖼️ **Visual Appeal**: Uses high-quality images to showcase the beauty of Samarkand.  
-- 🧭 **User-Friendly Navigation**: Easy-to-use navigation links that allow users to quickly access different sections of the guide.
+- 📜 **History timeline** of Samarkand, from Marakanda in the 8th century BC to Amir Temur's capital.
+- 🏛 **Landmarks:** Registan Square, the Gur-Emir Mausoleum and the Bibi-Khanum Mosque, each with a photo and a short note.
+- 🏺 **Museums:** the Afrosiab Museum and the Ulugbek Observatory Museum.
+- 🖼 **Gallery** with a full-size image viewer (click a photo; close with ×, a click outside or `Esc`).
+- 🌍 **10 languages** in a header switcher; the choice is saved in `localStorage`.
+- ✨ **Animations:** sections fade in on scroll, floating gold ornaments on a canvas, a parallax hero.
+- 🧭 **Smooth scrolling** navigation, a header that changes on scroll and a back-to-top button.
+- 📱 **Responsive** layout with a slide-in mobile menu.
 
----
+## 📸 Screenshots
 
-## ⚙️ Getting Started
+### 💻 Desktop
 
-To get a local copy up and running, follow these simple steps:
+| Hero | History timeline |
+| :---: | :---: |
+| ![Hero](./screenshots/desktop-hero.webp) | ![History timeline](./screenshots/desktop-history.webp) |
 
-### 📥 Installation
+| Landmarks | Museums |
+| :---: | :---: |
+| ![Landmarks](./screenshots/desktop-landmarks.webp) | ![Museums](./screenshots/desktop-museums.webp) |
 
-1. 🔽 **Clone the repo**:
+| Gallery | Image viewer |
+| :---: | :---: |
+| ![Gallery](./screenshots/desktop-gallery.webp) | ![Image viewer](./screenshots/desktop-gallery-modal.webp) |
 
-```sh
-   git clone https://github.com/iqbolshoh/samarkand-travel-guide.git
+### 🌍 Languages
+
+| Uzbek | Russian | Arabic |
+| :---: | :---: | :---: |
+| ![Uzbek](./screenshots/desktop-lang-uz.webp) | ![Russian](./screenshots/desktop-lang-ru.webp) | ![Arabic](./screenshots/desktop-lang-ar.webp) |
+
+### 📱 Mobile
+
+| Hero | Menu | History | Landmarks |
+| :---: | :---: | :---: | :---: |
+| ![Mobile hero](./screenshots/mobile-hero.webp) | ![Mobile menu](./screenshots/mobile-menu.webp) | ![Mobile history](./screenshots/mobile-history.webp) | ![Mobile landmarks](./screenshots/mobile-landmarks.webp) |
+
+| Museums | Gallery | Image viewer | Uzbek |
+| :---: | :---: | :---: | :---: |
+| ![Mobile museums](./screenshots/mobile-museums.webp) | ![Mobile gallery](./screenshots/mobile-gallery.webp) | ![Mobile image viewer](./screenshots/mobile-gallery-modal.webp) | ![Mobile Uzbek](./screenshots/mobile-lang-uz.webp) |
+
+## 🧭 How to Use
+
+1. 🏠 Open the page and press **Explore Now**, or use the menu: **History**, **Landmarks**, **Museums**, **Gallery**.
+2. 🌍 Pick a language in the switcher at the right of the header.
+3. 🖼 Click any gallery photo to open it full size.
+4. ⬆️ Use the round button in the corner to jump back to the top.
+
+## 🚀 Getting Started
+
+```bash
+git clone https://github.com/Iqbolshoh/javascript-samarkand-travel.git
+cd javascript-samarkand-travel
 ```
 
-2. 📁 **Navigate to the project directory**:
+Open `index.html` in a browser, or serve the folder locally:
 
-   ```sh
-   cd samarkand-travel-guide
-   ```
+```bash
+python3 -m http.server 8000
+# then open http://localhost:8000
+```
 
-3. 🌐 **Open `index.html`** in your web browser to view the guide:
+## 🌍 Languages
 
-   ```sh
-   open index.html
-   ```
+English, Русский, O‘zbek, Тоҷикӣ, فارسی, العربية, हिन्दी, 中文, Deutsch and Français.
 
----
+All texts live in `src/js/lang.js`. Every translatable element in `index.html` has a `data-lang-key` attribute; to add a language, copy the `en` block in `translations`, translate it, and add an `<option>` to the `.lang-select` list.
 
-## 🚀 Usage
+## 🗂 Structure
 
-Simply open the `index.html` file in your web browser to view the travel guide. The site is fully responsive and will adjust based on the screen size of your device.
+```
+javascript-samarkand-travel/
+├── index.html          # the whole page
+├── favicon.ico
+├── src/
+│   ├── css/styles.css  # layout, theme, animations, mobile menu
+│   ├── js/lang.js      # translations + language switcher
+│   ├── js/main.js      # menu, smooth scroll, reveal, gallery viewer, ornaments
+│   └── images/         # landmark, museum and gallery photos
+└── screenshots/        # README screenshots
+```
 
-## 🖥 Technologies Used
-![HTML](https://img.shields.io/badge/HTML-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
+## 🛠 Tech Stack
 
-## 📜 License
-This project is open-source and available under the **MIT License**.
+- 🧱 **HTML5** — semantic single page
+- 🎨 **CSS3** — Flexbox/Grid, keyframe animations, Google Fonts (Cormorant Garamond, Poppins)
+- ⚙️ **Vanilla JavaScript** — IntersectionObserver, Canvas 2D, `localStorage`
 
-## 🤝 Contributing  
-🎯 Contributions are welcome! If you have suggestions or want to enhance the project, feel free to fork the repository and submit a pull request.
+## 🤝 Contributing
 
-## 📬 Connect with Me  
-💬 I love meeting new people and discussing tech, business, and creative ideas. Let’s connect! You can reach me on these platforms:
+Contributions are welcome! 🎯 Ideas: more landmarks (Shah-i-Zinda, Ulugbek Observatory), a map, opening hours and ticket prices, more languages.
+
+1. Fork the repository
+2. Create a branch: `git checkout -b feature/my-idea`
+3. Commit your changes and open a pull request
+
+## 📄 License
+
+This project is licensed under the [MIT License](./LICENSE).
+
+## 📬 Connect with Me
+
+💬 I love meeting new people and discussing tech, business, and creative ideas. Let's connect! You can reach me on these platforms:
 
 <div align="center">
-  <table>
-    <tr>
-      <td>
-        <a href="https://iqbolshoh.uz" target="_blank">
-          <img src="https://img.icons8.com/color/48/domain.png" 
-               height="40" width="40" alt="Website" title="Website" />
-        </a>
-      </td>
-      <td>
-        <a href="mailto:iilhomjonov777@gmail.com" target="_blank">
-          <img src="https://github.com/gayanvoice/github-active-users-monitor/blob/master/public/images/icons/gmail.svg"
-               height="40" width="40" alt="Email" title="Email" />
-        </a>
-      </td>
-      <td>
-        <a href="https://github.com/iqbolshoh" target="_blank">
-          <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/github.svg"
-               height="40" width="40" alt="GitHub" title="GitHub" />
-        </a>
-      </td>
-      <td>
-        <a href="https://www.linkedin.com/in/iqbolshoh/" target="_blank">
-          <img src="https://github.com/gayanvoice/github-active-users-monitor/blob/master/public/images/icons/linkedin.svg"
-               height="40" width="40" alt="LinkedIn" title="LinkedIn" />
-        </a>
-      </td>
-      <td>
-        <a href="https://t.me/iqbolshoh_777" target="_blank">
-          <img src="https://github.com/gayanvoice/github-active-users-monitor/blob/master/public/images/icons/telegram.svg"
-               height="40" width="40" alt="Telegram" title="Telegram" />
-        </a>
-      </td>
-      <td>
-        <a href="https://wa.me/998997799333" target="_blank">
-          <img src="https://github.com/gayanvoice/github-active-users-monitor/blob/master/public/images/icons/whatsapp.svg"
-               height="40" width="40" alt="WhatsApp" title="WhatsApp" />
-        </a>
-      </td>
-      <td>
-        <a href="https://instagram.com/iqbolshoh_777" target="_blank">
-          <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg"
-               height="40" width="40" alt="Instagram" title="Instagram" />
-        </a>
-      </td>
-      <td>
-        <a href="https://x.com/iqbolshoh_777" target="_blank">
-          <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white"
-               height="40" width="40" alt="X" title="X (Twitter)" />
-        </a>
-      </td>
-      <td>
-        <a href="https://www.youtube.com/@Iqbolshoh_777" target="_blank">
-          <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/youtube.svg"
-               height="40" width="40" alt="YouTube" title="YouTube" />
-        </a>
-      </td>
-    </tr>
-  </table>
+
+[![Website](https://img.shields.io/badge/Website-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white)](https://iqbolshoh.uz)
+[![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:iilhomjonov777@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/iqbolshoh)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/iqbolshoh)
+[![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/+998997799333)
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/998997799333)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/iqbolshoh.dev)
+[![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/iqbolshoh_dev)
+[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@iqbolshoh_dev)
+
 </div>
