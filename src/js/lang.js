@@ -1,6 +1,6 @@
 const translations = {
     en: {
-        title: "About Samarkand - Silk Road's Jewel",
+        title: "Samarkand Travel - Silk Road's Jewel",
         header_title: "Samarkand",
         nav_history: "History",
         nav_landmarks: "Landmarks",
@@ -48,7 +48,7 @@ const translations = {
         gallery_ulugbek: "Ulugbek Observatory",
         gallery_daniel: "Saint Daniel's Tomb",
 
-        footer_text: "© 2025 About Samarkand. All rights reserved.",
+        footer_text: "© 2025 Samarkand Travel. All rights reserved.",
         footer_contact: "Contact Us"
     },
 
@@ -542,7 +542,7 @@ function updateLanguage(lang) {
     });
 
     document.querySelector('html').lang = lang;
-    document.title = translations[lang].title || 'About Samarkand';
+    document.title = translations[lang].title || 'Samarkand Travel';
 }
 
 document.querySelector('.lang-select').addEventListener('change', (e) => {
