@@ -48,8 +48,7 @@ const translations = {
         gallery_ulugbek: "Ulugbek Observatory",
         gallery_daniel: "Saint Daniel's Tomb",
 
-        footer_text: "© 2025 Samarkand Travel. All rights reserved.",
-        footer_contact: "Contact Us"
+        footer_text: "© 2025 Samarkand Travel. All rights reserved."
     },
 
     ru: {
@@ -101,8 +100,7 @@ const translations = {
         gallery_ulugbek: "Обсерватория Улугбека",
         gallery_daniel: "Гробница Святого Даниила",
 
-        footer_text: "© 2025 О Самарканде. Все права защищены.",
-        footer_contact: "Связаться с нами"
+        footer_text: "© 2025 О Самарканде. Все права защищены."
     },
 
     uz: {
@@ -154,8 +152,7 @@ const translations = {
         gallery_ulugbek: "Uluğbek rasadxonasi",
         gallery_daniel: "Doniyor payğambarning qabri",
 
-        footer_text: "© 2025 Samarqand haqida. Barça huquqlar himoyalangan.",
-        footer_contact: "Biz bilan boğlaning"
+        footer_text: "© 2025 Samarqand haqida. Barça huquqlar himoyalangan."
     },
 
     tj: {
@@ -207,8 +204,7 @@ const translations = {
         gallery_ulugbek: "Расадхонаи Улуғбек",
         gallery_daniel: "Мақбараи Ҳазрати Дониёл",
 
-        footer_text: "© 2025 Дар бораи Самарқанд. Ҳамаи ҳуқуқҳо маҳфузанд.",
-        footer_contact: "Бо мо тамос гиред"
+        footer_text: "© 2025 Дар бораи Самарқанд. Ҳамаи ҳуқуқҳо маҳфузанд."
     },
 
     fa: {
@@ -260,8 +256,7 @@ const translations = {
         gallery_ulugbek: "رصدخانه اولوغ‌بیگ",
         gallery_daniel: "آرامگاه حضرت دانیال",
 
-        footer_text: "© 2025 درباره سمرقند. تمامی حقوق محفوظ است.",
-        footer_contact: "تماس با ما"
+        footer_text: "© 2025 درباره سمرقند. تمامی حقوق محفوظ است."
     },
 
     ar: {
@@ -313,8 +308,7 @@ const translations = {
         gallery_ulugbek: "مرصد أولوغ بيك",
         gallery_daniel: "ضريح النبي دانيال",
 
-        footer_text: "© 2025 عن سمرقند. جميع الحقوق محفوظة.",
-        footer_contact: "اتصل بنا"
+        footer_text: "© 2025 عن سمرقند. جميع الحقوق محفوظة."
     },
 
     hi: {
@@ -366,8 +360,7 @@ const translations = {
         gallery_ulugbek: "उलुगबेक वेधशाला",
         gallery_daniel: "संत डैनियल का मकबरा",
 
-        footer_text: "© 2025 समरकंद के बारे में। सर्वाधिकार सुरक्षित।",
-        footer_contact: "हमसे संपर्क करें"
+        footer_text: "© 2025 समरकंद के बारे में। सर्वाधिकार सुरक्षित।"
     },
 
     zh: {
@@ -419,8 +412,7 @@ const translations = {
         gallery_ulugbek: "乌鲁伯克天文台",
         gallery_daniel: "圣但以理墓",
 
-        footer_text: "© 2025 关于撒马尔罕。版权所有。",
-        footer_contact: "联系我们"
+        footer_text: "© 2025 关于撒马尔罕。版权所有。"
     },
 
     de: {
@@ -472,8 +464,7 @@ const translations = {
         gallery_ulugbek: "Ulugbek-Observatorium",
         gallery_daniel: "Grab des Heiligen Daniel",
 
-        footer_text: "© 2025 Über Samarkand. Alle Rechte vorbehalten.",
-        footer_contact: "Kontaktieren Sie uns"
+        footer_text: "© 2025 Über Samarkand. Alle Rechte vorbehalten."
     },
 
     fr: {
@@ -525,29 +516,34 @@ const translations = {
         gallery_ulugbek: "Observatoire d’Ulugbek",
         gallery_daniel: "Tombeau de Saint Daniel",
 
-        footer_text: "© 2025 À propos de Samarcande. Tous droits réservés.",
-        footer_contact: "Contactez-nous"
+        footer_text: "© 2025 À propos de Samarcande. Tous droits réservés."
     }
 };
 
-let currentLang = localStorage.getItem('selectedLanguage') || 'en';
+const RTL_LANGUAGES = ['ar', 'fa'];
+
+let currentLang = localStorage.getItem('selectedLanguage');
+if (!translations[currentLang]) currentLang = 'en';
 
 function updateLanguage(lang) {
+    if (!translations[lang]) lang = 'en';
     currentLang = lang;
     localStorage.setItem('selectedLanguage', lang);
 
     document.querySelectorAll('[data-lang-key]').forEach(element => {
         const key = element.getAttribute('data-lang-key');
-        element.textContent = translations[lang][key] || '';
+        const text = translations[lang][key] ?? translations.en[key];
+        if (text !== undefined) element.textContent = text;
     });
 
-    document.querySelector('html').lang = lang;
+    document.documentElement.lang = lang;
+    document.documentElement.dir = RTL_LANGUAGES.includes(lang) ? 'rtl' : 'ltr';
     document.title = translations[lang].title || 'Samarkand Travel';
 }
 
-document.querySelector('.lang-select').addEventListener('change', (e) => {
-    updateLanguage(e.target.value);
-});
+const languageSelect = document.querySelector('.lang-select');
+languageSelect.value = currentLang;
+languageSelect.addEventListener('change', (e) => updateLanguage(e.target.value));
 
-document.querySelector('.lang-select').value = currentLang;
-updateLanguage(currentLang);
+// Apply the saved language on load (it used to be stored but never applied)
+if (currentLang !== 'en') updateLanguage(currentLang);

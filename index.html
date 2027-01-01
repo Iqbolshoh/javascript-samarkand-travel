@@ -24,7 +24,7 @@
                 <a href="#museums" data-lang-key="nav_museums">Museums</a>
                 <a href="#gallery" data-lang-key="nav_gallery">Gallery</a>
                 <div class="lang-switcher">
-                    <select class="lang-select" onchange="updateLanguage(this.value)">
+                    <select class="lang-select" aria-label="Language">
                         <option value="en" selected>English</option>
                         <option value="ru">Русский</option>
                         <option value="uz">Özbek</option>
@@ -65,17 +65,17 @@
                 <div class="timeline-item">
                     <div class="timeline-marker"></div>
                     <div class="timeline-content">
-                        <h3 data-lang-key="history_sasanian_title">3rd–7th Century</h3>
-                        <p data-lang-key="history_sasanian_text">During the Sasanian era, Samarkand remained a key
-                            cultural and trading hub of Central Asia.</p>
+                        <h3 data-lang-key="history_329bc_title">329 BC</h3>
+                        <p data-lang-key="history_329bc_text">Alexander the Great conquers Samarkand, highlighting its
+                            strategic value along the Great Silk Road.</p>
                     </div>
                 </div>
                 <div class="timeline-item">
                     <div class="timeline-marker"></div>
                     <div class="timeline-content">
-                        <h3 data-lang-key="history_329bc_title">329 BC</h3>
-                        <p data-lang-key="history_329bc_text">Alexander the Great conquers Samarkand, highlighting its
-                            strategic value along the Great Silk Road.</p>
+                        <h3 data-lang-key="history_sasanian_title">3rd–7th Century</h3>
+                        <p data-lang-key="history_sasanian_text">During the Sasanian era, Samarkand remained a key
+                            cultural and trading hub of Central Asia.</p>
                     </div>
                 </div>
                 <div class="timeline-item">
@@ -94,6 +94,20 @@
                             vast empire, sparking a golden age of architecture, science, and culture.</p>
                     </div>
                 </div>
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <h3 data-lang-key="history_1868_title">1868</h3>
+                        <p data-lang-key="history_1868_text">Russian forces conquer Samarkand, integrating it into the Russian Empire.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <h3 data-lang-key="history_1925_title">1925–1939</h3>
+                        <p data-lang-key="history_1925_text">Samarkand serves as Uzbekistan’s capital, later becoming a UNESCO World Heritage Site.</p>
+                    </div>
+                </div>
             </div>
         </section>
 
@@ -103,7 +117,7 @@
                 tilework and majestic domes.</p>
             <div class="landmark-card">
                 <div class="card">
-                    <img src="./src/images/registan.png" alt="Registan Square" />
+                    <img src="./src/images/registan.jpg" alt="Registan Square" />
                     <div class="card-content">
                         <h3 data-lang-key="landmark_registan_title">Registan Square</h3>
                         <p data-lang-key="landmark_registan_text">A UNESCO World Heritage Site, featuring the Ulugbek
@@ -159,15 +173,15 @@
             <p data-lang-key="gallery_text">Immerse yourself in Samarkand’s vibrant beauty through these captivating
                 images.</p>
             <div class="gallery">
-                <div class="gallery-item">
+                <div class="gallery-item" tabindex="0" role="button">
                     <img src="./src/images/shahi_zinda.jpg" alt="Shahi Zinda" />
                     <div class="gallery-overlay"><span data-lang-key="gallery_shahi_zinda">Shahi Zinda</span></div>
                 </div>
-                <div class="gallery-item">
+                <div class="gallery-item" tabindex="0" role="button">
                     <img src="./src/images/ulugbek-observatory.jpg" alt="Ulugbek Observatory" />
                     <div class="gallery-overlay"><span data-lang-key="gallery_ulugbek">Ulugbek Observatory</span></div>
                 </div>
-                <div class="gallery-item">
+                <div class="gallery-item" tabindex="0" role="button">
                     <img src="./src/images/gallery-daniel.jpg" alt="Saint Daniel's Tomb" />
                     <div class="gallery-overlay"><span data-lang-key="gallery_daniel">Saint Daniel's Tomb</span></div>
                 </div>
@@ -176,13 +190,12 @@
     </main>
 
     <footer>
-        <p data-lang-key="footer_text">© 2025 Samarkand Travel. All rights reserved. <a href="#contact"
-                data-lang-key="footer_contact">Contact Us</a></p>
+        <p data-lang-key="footer_text">© 2025 Samarkand Travel. All rights reserved.</p>
     </footer>
 
     <div class="modal" id="galleryModal" style="display:none;">
         <div class="modal-content">
-            <span class="modal-close">×</span>
+            <span class="modal-close" role="button" tabindex="0" aria-label="Close">×</span>
             <img src="" alt="Gallery Image" id="modalImage" />
         </div>
     </div>

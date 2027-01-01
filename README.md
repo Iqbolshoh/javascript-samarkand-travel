@@ -29,11 +29,11 @@ Plain **HTML, CSS and JavaScript**. No build step, no dependencies. ⚡
 
 ## ✨ Features
 
-- 📜 **History timeline** of Samarkand, from Marakanda in the 8th century BC to Amir Temur's capital.
+- 📜 **History timeline** of Samarkand in seven steps, from Marakanda in the 8th century BC to the 1925–1939 capital years.
 - 🏛 **Landmarks:** Registan Square, the Gur-Emir Mausoleum and the Bibi-Khanum Mosque, each with a photo and a short note.
 - 🏺 **Museums:** the Afrosiab Museum and the Ulugbek Observatory Museum.
-- 🖼 **Gallery** with a full-size image viewer (click a photo; close with ×, a click outside or `Esc`).
-- 🌍 **10 languages** in a header switcher; the choice is saved in `localStorage`.
+- 🖼 **Gallery** with a full-size image viewer (click a photo or press `Enter` on it; close with ×, a click outside or `Esc`).
+- 🌍 **10 languages** in a header switcher; the choice is saved in `localStorage` and restored on the next visit, and Arabic and Persian switch the page to right-to-left.
 - ✨ **Animations:** sections fade in on scroll, floating gold ornaments on a canvas, a parallax hero.
 - 🧭 **Smooth scrolling** navigation, a header that changes on scroll and a back-to-top button.
 - 📱 **Responsive** layout with a slide-in mobile menu.
