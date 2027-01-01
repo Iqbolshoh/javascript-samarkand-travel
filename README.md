@@ -93,7 +93,7 @@ python3 -m http.server 8000
 
 ## 🌍 Languages
 
-English, Русский, O‘zbek, Тоҷикӣ, فارسی, العربية, हिन्दी, 中文, Deutsch and Français.
+English, Русский, Özbek, Тоҷикӣ, فارسی, العربية, हिन्दी, 中文, Deutsch and Français.
 
 All texts live in `src/js/lang.js`. Every translatable element in `index.html` has a `data-lang-key` attribute; to add a language, copy the `en` block in `translations`, translate it, and add an `<option>` to the `.lang-select` list.
 
