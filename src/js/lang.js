@@ -116,7 +116,7 @@ const translations = {
 
         history_title: "Samarqand tarixi",
         history_8bc_title: "Miloddan avvalgi 8-asr",
-        history_8bc_text: "Marokanda nomi bilan taşkil topgan, Zarduştiylarning 'Avesto'sida Soğdiyona poytaxti sifatida tilga olingan.",
+        history_8bc_text: "Marokanda nomi bilan taşkil topgan, Zarduştiylarning «Avesto»sida Soğdiyona poytaxti sifatida tilga olingan.",
         history_sasanian_title: "3–7-asrlar",
         history_sasanian_text: "Sosoniylar davrida Samarqand Markaziy Osiyoning muhim madaniy va savdo markazi bölib qolgan.",
         history_329bc_title: "Miloddan avvalgi 329-yil",
