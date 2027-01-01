@@ -44,9 +44,13 @@ document.addEventListener('DOMContentLoaded', function () {
                 e.preventDefault();
                 const target = document.querySelector(this.getAttribute('href'));
                 if (target) {
-                    target.scrollIntoView({
-                        behavior: 'smooth'
-                    });
+                    // Layout offset, not getBoundingClientRect: hidden sections are
+                    // still translated down, and the fixed header covers the top
+                    let top = 0;
+                    for (let el = target; el; el = el.offsetParent) top += el.offsetTop;
+                    // .scrolled adds 10px padding above and below the header
+                    const headerHeight = header.offsetHeight + (header.classList.contains('scrolled') ? 0 : 20);
+                    window.scrollTo({ top: Math.max(0, top - headerHeight), behavior: 'smooth' });
                 }
             });
         });
@@ -59,7 +63,7 @@ document.addEventListener('DOMContentLoaded', function () {
             header.classList.toggle('scrolled', window.scrollY > 50);
 
             // Parallax effect
-            hero.style.backgroundPositionY = `${window.scrollY * 0.5}px`;
+            hero.style.backgroundPositionY = `calc(50% + ${window.scrollY * 0.5}px)`;
         });
     }
 
@@ -90,12 +94,20 @@ document.addEventListener('DOMContentLoaded', function () {
 
         // Open modal with clicked image
         galleryItems.forEach(item => {
-            item.addEventListener('click', function () {
-                const imgElement = this.querySelector('img');
+            const open = () => {
+                const imgElement = item.querySelector('img');
                 modalImg.src = imgElement.src;
                 modalImg.alt = imgElement.alt;
                 modal.style.display = 'flex';
                 document.body.style.overflow = 'hidden';
+                closeModalBtn.focus();
+            };
+            item.addEventListener('click', open);
+            item.addEventListener('keydown', (e) => {
+                if (e.key === 'Enter' || e.key === ' ') {
+                    e.preventDefault();
+                    open();
+                }
             });
         });
 
@@ -107,6 +119,7 @@ document.addEventListener('DOMContentLoaded', function () {
 
         // Close modal events
         closeModalBtn.addEventListener('click', closeModal);
+        closeModalBtn.addEventListener('keydown', (e) => (e.key === 'Enter' || e.key === ' ') && (e.preventDefault(), closeModal()));
         modal.addEventListener('click', (e) => e.target === modal && closeModal());
         document.addEventListener('keydown', (e) => e.key === 'Escape' && modal.style.display === 'flex' && closeModal());
 
@@ -157,7 +170,7 @@ document.addEventListener('DOMContentLoaded', function () {
             left: '0',
             width: '100%',
             height: '100%',
-            zIndex: '0',
+            zIndex: '-1',
             pointerEvents: 'none'
         });
         document.body.appendChild(canvas);
